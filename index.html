@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup Form Design</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body, html {
+      height: 100%;
+      font-family: 'Poppins', sans-serif;
+      color: #f0f0f0;
+      background: #e0e0e0;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      padding: 20px;
+    }
+
+    .card {
+      width: 900px;
+      max-width: 100%;
+      display: flex;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .left {
+      background: #2a3e57;
+      flex: 1;
+      padding: 40px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .left::before {
+      content: "";
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 40px;
+      height: 80px;
+      background: #c2a15d;
+    }
+
+    .left h1 {
+      font-size: 2rem;
+      line-height: 1.3;
+      color: #fff;
+      z-index: 1;
+    }
+
+    .left .circle-placeholder {
+      margin-top: 40px;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: #4f5e74;
+      align-self: center;
+      z-index: 1;
+    }
+
+    .right {
+      background: #32475e;
+      flex: 1.4;
+      padding: 40px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .right .top-link {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 0.9rem;
+      color: #fafafa;
+    }
+    .right .top-link a {
+      color: #c2a15d;
+      text-decoration: none;
+    }
+
+    .right .logo {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #c2a15d;
+      margin-bottom: 30px;
+    }
+
+    .right h2 {
+      color: #fff;
+      font-size: 1.8rem;
+      margin-bottom: 30px;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .form-row.single {
+      display: block;
+    }
+
+    .form-group {
+      flex: 1;
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      color: #ddd;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px 12px;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(194, 161, 93, 0.5);
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+      color: #ddd;
+    }
+    .checkbox-group input {
+      margin-right: 8px;
+    }
+    .checkbox-group a {
+      color: #c2a15d;
+      text-decoration: none;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: #c2a15d;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      color: #fff;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+    .btn:hover {
+      background: #b19250;
+    }
+
+    .social-buttons {
+      display: flex;
+      gap: 20px;
+    }
+    .social-buttons button {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      padding: 10px;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      color: #fff;
+    }
+    .social-buttons .fb {
+      background: #4267B2;
+    }
+    .social-buttons .tw {
+      background: #1DA1F2;
+    }
+
+    .footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="left">
+        <h1>Let’s Make it Happen Together!</h1>
+        <div class="circle-placeholder"></div>
+      </div>
+      <div class="right">
+        <div class="top-link">Already have an account? <a href="#">Sign in here!</a></div>
+        <div class="logo">CO.</div>
+        <h2>Create An Account</h2>
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first">First Name</label>
+              <input type="text" id="first" placeholder="First name">
+            </div>
+            <div class="form-group">
+              <label for="last">Last Name</label>
+              <input type="text" id="last" placeholder="Last name">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="email@example.com">
+            </div>
+            <div class="form-group">
+              <label for="address">Address</label>
+              <input type="text" id="address" placeholder="Address goes here">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pass">Create Password</label>
+              <input type="password" id="pass" placeholder="••••••">
+            </div>
+            <div class="form-group">
+              <label for="confirm">Confirm Password</label>
+              <input type="password" id="confirm" placeholder="••••••">
+            </div>
+          </div>
+          <div class="checkbox-group">
+            <input type="checkbox" id="terms">
+            <label for="terms">Creating your account and you accepting <a href="#">Terms & Conditions</a>.</label>
+          </div>
+          <button type="submit" class="btn">Create Account</button>
+          <div class="social-buttons">
+            <button type="button" class="fb">Sign up Using Facebook</button>
+            <button type="button" class="tw">Sign up Using Twitter</button>
+          </div>
+          <div class="footer">©copyright 2030. Company inc ltd.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
